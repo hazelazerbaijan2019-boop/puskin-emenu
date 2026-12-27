@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Puşkin Restoran · Menyu</title>
+<meta name="description" content="Puşkin Restoranın menyusu: dönər, lahmacun, pide, pizza, isti yeməklər, şirniyyat. Bakı, Puşkin küçəsi 13. Ödənişsiz çatdırılma.">
+<meta property="og:title" content="Puşkin Restoran · Menyu">
+<meta property="og:description" content="Dönər, lahmacun, pide, pizza, isti yeməklər. Ödənişsiz çatdırılma.">
+<meta property="og:image" content="https://puskin.dftpos.com/img/og.jpg">
+<meta property="og:url" content="https://puskin.dftpos.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#10141c">
+<script>matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.classList.add('mv')</script>
+<link rel="icon" href="img/s/mark.webp">
+<link rel="preload" as="image" href="v/kes.webp?v=61" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/AlumniSans-latin.woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css?v=61">
+<link rel="stylesheet" href="style.css?v=61">
+</head>
+<body>
+<a class="skip" href="#menu">Menyuya keç</a>
+<header class="hero" id="bas">
+  <video class="hv" muted loop playsinline preload="none" poster="v/kes.webp?v=61" data-v="v/kes.mp4?v=61" aria-label="Ustanın dönəri bıçaqla kəsməsi"></video>
+  <img class="logo" src="img/s/logo.webp" alt="Puşkin Restoran" width="480" height="450">
+  <div class="hero-t">
+    <h1 class="cut" data-t="Bıçaqdan boşqaba">Bıçaqdan boşqaba</h1>
+    <p><b id="now"></b> Puşkin küçəsi 13. Çatdırılma ödənişsizdir.</p>
+    <p class="hb"><button class="btn" type="button" data-form="0">Dönərini yığ</button><a class="btn line" href="#g-doner">Menyu</a></p>
+  </div>
+</header>
+<nav class="bar" id="bar" aria-label="Bölmələr"><button type="button" id="dQ" aria-label="Axtar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button><div class="tabs" id="tabs"></div></nav>
+<main id="menu"></main>
+<footer class="end" id="elaqe">
+  <img id="endImg" src="img/p/20261203.webp" alt="Puşkin Restoranın paketi və pizza qutuları" loading="lazy">
+  <div class="end-t">
+    <h2>Evə də gətiririk</h2>
+    <p class="lead">Çatdırılma ödənişsizdir. Yeməkləri siyahıya yığın, WhatsApp-a bir toxunuşla göndərin.</p>
+    <p class="end-b"><a class="btn" href="https://wa.me/994555454004">WhatsApp-a yaz</a><a class="btn line" href="tel:+994124932572">012 493 25 72</a></p>
+    <dl>
+      <div><dt>Ünvan</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Pu%C5%9Fkin%20Restoran%2C%20Pu%C5%9Fkin%20k%C3%BC%C3%A7%C9%99si%2013%2C%20Bak%C4%B1">Puşkin küçəsi 13, Səməd Vurğun bağının yanı</a></dd></div>
+      <div><dt>İş saatı</dt><dd>Hər gün 08:00 – 01:00</dd></div>
+      <div><dt>Telefon</dt><dd><a href="tel:+994508542222">050 854 22 22</a>, <a href="tel:+994555454004">055 545 40 04</a></dd></div>
+      <div><dt>Şikayət və təklif</dt><dd><a href="tel:+994705785555">070 578 55 55</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/puskinrestoran">@puskinrestoran</a></dd></div>
+    </dl>
+  </div>
+</footer>
+<button class="cart" id="dList" type="button" hidden><span>Siyahım</span><b id="cnt"></b><em id="sum"></em></button>
+<dialog class="dlg sheet" id="sheet" aria-label="Məhsul"><div class="in" id="shIn" data-lenis-prevent></div></dialog>
+<dialog class="dlg sheet qd" id="qurD" aria-label="Öz dönərini yığ"><div class="in" id="qur" data-lenis-prevent></div></dialog>
+<dialog class="dlg nav" id="nav" aria-label="Axtarış"><div class="in"><form class="qf" id="qf" role="search"><input id="q" type="search" placeholder="Yemək axtar" aria-label="Yemək axtar" autocomplete="off" enterkeyhint="search"><button type="button" class="x" data-x aria-label="Bağla">×</button></form><div id="navB" data-lenis-prevent></div></div></dialog>
+<dialog class="dlg list" id="list" aria-label="Siyahım"><div class="in" id="liIn" data-lenis-prevent></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="lenis.min.js"></script>
+<script src="menu.js?v=61"></script>
+<script src="app.js?v=61"></script>
+</body>
+</html>
